@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 导航站 - 优化版</title>
+    <meta name="description" content="AI 导航站 - 收录 92 个优质 AI 工具、网盘资源、跨境电商平台">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 20px; }
+        
+        /* 顶部导航 */
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 28px; font-weight: bold; text-decoration: none; color: white; }
+        .nav-menu { display: flex; gap: 30px; }
+        .nav-menu a { color: white; text-decoration: none; font-weight: 500; }
+        .nav-menu a:hover { opacity: 0.8; }
+        
+        /* 搜索区 */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 60px 20px;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 { font-size: 42px; margin-bottom: 15px; }
+        .hero p { font-size: 18px; margin-bottom: 30px; opacity: 0.9; }
+        .search-box {
+            max-width: 700px;
+            margin: 0 auto;
+            display: flex;
+            background: white;
+            border-radius: 50px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .search-box input {
+            flex: 1;
+            padding: 18px 30px;
+            border: none;
+            font-size: 16px;
+            outline: none;
+        }
+        .search-box button {
+            padding: 18px 40px;
+            background: #667eea;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .search-box button:hover { background: #764ba2; }
+        
+        /* 分类标签 */
+        .categories {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 30px 20px;
+            flex-wrap: wrap;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .category-tab {
+            padding: 12px 30px;
+            background: #f0f0f0;
+            border-radius: 25px;
+            text-decoration: none;
+            color: #666;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        .category-tab:hover, .category-tab.active {
+            background: #667eea;
+            color: white;
+        }
+        
+        /* 资源卡片 */
+        .resources { padding: 40px 20px; }
+        .section-title {
+            font-size: 28px;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 25px;
+        }
+        .resource-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            gap: 20px;
+        }
+        .resource-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        .resource-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            flex-shrink: 0;
+        }
+        .resource-content { flex: 1; }
+        .resource-title { font-size: 18px; font-weight: bold; margin-bottom: 8px; color: #333; }
+        .resource-desc { font-size: 14px; color: #666; margin-bottom: 15px; line-height: 1.6; }
+        .resource-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 15px; }
+        .tag {
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+        .tag.free { background: #e6f4e6; color: #2e7d32; }
+        .tag.freemium { background: #fff4e6; color: #f57c00; }
+        .tag.paid { background: #ffebee; color: #c62828; }
+        .tag.cn { background: #e3f2fd; color: #1976d2; }
+        .resource-link {
+            display: inline-block;
+            padding: 8px 20px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        .resource-link:hover { background: #764ba2; }
+        
+        /* 页脚 */
+        .footer {
+            background: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: 60px;
+        }
+        .footer a { color: white; text-decoration: none; margin: 0 15px; }
+        
+        /* 统计 */
+        .stats {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            background: #f5f7fa;
+            border-radius: 10px;
+        }
+        .stat-number {
+            font-size: 36px;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .stat-label {
+            font-size: 14px;
+            color: #666;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="/" class="logo">🚀 AI 导航站</a>
+                <div class="nav-menu">
+                    <a href="#ai-tools">AI 工具</a>
+                    <a href="#cloud-search">网盘搜索</a>
+                    <a href="#ecommerce">跨境电商</a>
+                    <a href="#education">教育</a>
+                    <a href="#design">设计</a>
+                    <a href="#office">办公</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 搜索区 -->
+    <section class="hero">
+        <div class="container">
+            <h1>发现最好的 AI 工具和资源</h1>
+            <p>一站式导航平台，收录 92 个优质工具，持续更新中</p>
+            <div class="search-box">
+                <input type="text" placeholder="搜索 AI 工具、网盘资源、电商平台..." id="searchInput">
+                <button onclick="searchResources()">搜索</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 分类标签 -->
+    <div class="categories">
+        <a href="#all" class="category-tab active">全部 (92)</a>
+        <a href="#ai-tools" class="category-tab">🤖 AI 工具 (16)</a>
+        <a href="#cloud-search" class="category-tab">☁️ 网盘搜索 (8)</a>
+        <a href="#ecommerce" class="category-tab">🌐 跨境电商 (8)</a>
+        <a href="#education" class="category-tab">📚 教育 (10)</a>
+        <a href="#design" class="category-tab">🎨 设计 (10)</a>
+        <a href="#office" class="category-tab">💼 办公 (10)</a>
+    </div>
+
+    <!-- 统计信息 -->
+    <div class="container">
+        <div class="stats">
+            <h2 style="margin-bottom: 20px; color: #667eea;">📊 网站统计</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">92</div>
+                    <div class="stat-label">总资源数</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">16</div>
+                    <div class="stat-label">AI 工具</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">8</div>
+                    <div class="stat-label">网盘搜索</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">8</div>
+                    <div class="stat-label">跨境电商</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">30</div>
+                    <div class="stat-label">教育/设计/办公</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 资源列表（示例：AI 写作工具） -->
+    <div class="resources">
+        <div class="container">
+            <h2 class="section-title">🤖 AI 写作工具（6 个）</h2>
+            <div class="resource-grid">
+                <!-- OpenClaw -->
+                <div class="resource-card">
+                    <div class="resource-icon" style="background: #FFE5E5;">🦞</div>
+                    <div class="resource-content">
+                        <h3 class="resource-title">OpenClaw ⭐主力</h3>
+                        <p class="resource-desc">开源 AI 自动化框架，零门槛使用 AI 技能，支持微博自动发布</p>
+                        <div class="resource-tags">
+                            <span class="tag free">✅ 免费</span>
+                            <span class="tag cn">🇨🇳 国内</span>
+                            <span class="tag">开源</span>
+                        </div>
+                        <a href="https://github.com/openclaw/openclaw" target="_blank" class="resource-link">访问官网 →</a>
+                    </div>
+                </div>
+
+                <!-- ChatGPT -->
+                <div class="resource-card">
+                    <div class="resource-icon" style="background: #E5F4FF;">💬</div>
+                    <div class="resource-content">
+                        <h3 class="resource-title">ChatGPT 🔥热门</h3>
+                        <p class="resource-desc">最强 AI 对话助手，写作、编程、学习全能</p>
+                        <div class="resource-tags">
+                            <span class="tag freemium">⚠️ 部分免费</span>
+                            <span class="tag">🌐 国际</span>
+                            <span class="tag">对话</span>
+                        </div>
+                        <a href="https://chat.openai.com" target="_blank" class="resource-link">访问官网 →</a>
+                    </div>
+                </div>
+
+                <!-- Claude -->
+                <div class="resource-card">
+                    <div class="resource-icon" style="background: #E5F4FF;">🤖</div>
+                    <div class="resource-content">
+                        <h3 class="resource-title">Claude</h3>
+                        <p class="resource-desc">Anthropic 最强 AI 助手，对话自然，逻辑清晰</p>
+                        <div class="resource-tags">
+                            <span class="tag freemium">⚠️ 部分免费</span>
+                            <span class="tag">🌐 国际</span>
+                            <span class="tag">写作</span>
+                        </div>
+                        <a href="https://claude.ai" target="_blank" class="resource-link">访问官网 →</a>
+                    </div>
+                </div>
+
+                <!-- Gemini -->
+                <div class="resource-card">
+                    <div class="resource-icon" style="background: #FFF4E5;">✨</div>
+                    <div class="resource-content">
+                        <h3 class="resource-title">Gemini</h3>
+                        <p class="resource-desc">Google 最强 AI 模型，支持文本、图片、代码</p>
+                        <div class="resource-tags">
+                            <span class="tag free">✅ 免费</span>
+                            <span class="tag">🌐 Google</span>
+                            <span class="tag">多模态</span>
+                        </div>
+                        <a href="https://gemini.google.com" target="_blank" class="resource-link">访问官网 →</a>
+                    </div>
+                </div>
+
+                <!-- Jasper -->
+                <div class="resource-card">
+                    <div class="resource-icon" style="background: #F0F0FF;">✍️</div>
+                    <div class="resource-content">
+                        <h3 class="resource-title">Jasper</h3>
+                        <p class="resource-desc">专业 AI 写作工具，营销文案、博客文章一键生成</p>
+                        <div class="resource-tags">
+                            <span class="tag paid">❌ 付费</span>
+                            <span class="tag">🌐 国际</span>
+                            <span class="tag">营销</span>
+                        </div>
+                        <a href="https://www.jasper.ai" target="_blank" class="resource-link">访问官网 →</a>
+                    </div>
+                </div>
+
+                <!-- Grammarly -->
+                <div class="resource-card">
+                    <div class="resource-icon" style="background: #E5FFE5;">✅</div>
+                    <div class="resource-content">
+                        <h3 class="resource-title">Grammarly</h3>
+                        <p class="resource-desc">AI 写作助手，语法检查、拼写纠正、风格优化</p>
+                        <div class="resource-tags">
+                            <span class="tag freemium">⚠️ 部分免费</span>
+                            <span class="tag">🌐 国际</span>
+                            <span class="tag">英语</span>
+                        </div>
+                        <a href="https://www.grammarly.com" target="_blank" class="resource-link">访问官网 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 AI 导航站。收录 92 个优质资源。All rights reserved.</p>
+            <p style="margin-top: 15px;">
+                <a href="#">关于我们</a> |
+                <a href="#">联系方式</a> |
+                <a href="#">提交收录</a> |
+                <a href="#">隐私政策</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // 搜索功能
+        function searchResources() {
+            const input = document.getElementById('searchInput').value.toLowerCase();
+            const cards = document.querySelectorAll('.resource-card');
+            
+            cards.forEach(card => {
+                const text = card.textContent.toLowerCase();
+                card.style.display = text.includes(input) ? 'flex' : 'none';
+            });
+        }
+
+        // 回车搜索
+        document.getElementById('searchInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                searchResources();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>AI 导航站 - 新增 30 个资源</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .resource-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 15px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            display: flex;
+            gap: 20px;
+        }
+        .resource-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            flex-shrink: 0;
+        }
+        .resource-content { flex: 1; }
+        .resource-title { font-size: 18px; font-weight: bold; margin-bottom: 8px; color: #333; }
+        .resource-desc { font-size: 14px; color: #666; margin-bottom: 15px; line-height: 1.6; }
+        .resource-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 15px; }
+        .tag { padding: 4px 12px; background: #f0f0f0; border-radius: 12px; font-size: 12px; color: #666; }
+        .resource-link {
+            display: inline-block;
+            padding: 8px 20px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        h2 { color: #667eea; margin-top: 30px; border-bottom: 2px solid #667eea; padding-bottom: 10px; }
+        .stats { background: #e8f4f8; padding: 20px; border-radius: 10px; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 新增 30 个优质资源</h1>
+        
+        <div class="stats">
+            <h2>📊 更新后统计</h2>
+            <p><strong>原资源数：</strong>62 个</p>
+            <p><strong>新增资源：</strong>30 个</p>
+            <p><strong>总计：</strong>92 个资源</p>
+            <p><strong>完成度：</strong>92/140 = 66%</p>
+        </div>
+
+        <h2>📚 教育类资源（10 个）</h2>
+
+        <!-- 中国大学 MOOC -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5F4FF;">🎓</div>
+            <div class="resource-content">
+                <h3 class="resource-title">中国大学 MOOC</h3>
+                <p class="resource-desc">国内顶尖高校课程平台，北大、清华、复旦等 985 高校课程免费学习</p>
+                <div class="resource-tags">
+                    <span class="tag">教育</span>
+                    <span class="tag">课程</span>
+                    <span class="tag">大学</span>
+                </div>
+                <a href="https://www.icourse163.org/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 网易云课堂 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFF4E5;">💻</div>
+            <div class="resource-content">
+                <h3 class="resource-title">网易云课堂</h3>
+                <p class="resource-desc">职业技能学习平台，编程、设计、产品、运营等实用技能课程</p>
+                <div class="resource-tags">
+                    <span class="tag">教育</span>
+                    <span class="tag">技能</span>
+                    <span class="tag">职业</span>
+                </div>
+                <a href="https://study.163.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Coursera -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5FFE5;">🎓</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Coursera</h3>
+                <p class="resource-desc">全球顶尖大学课程平台，斯坦福、耶鲁等名校课程，提供认证证书</p>
+                <div class="resource-tags">
+                    <span class="tag">教育</span>
+                    <span class="tag">国际</span>
+                    <span class="tag">证书</span>
+                </div>
+                <a href="https://www.coursera.org/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- edX -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #F0F0FF;">🏛️</div>
+            <div class="resource-content">
+                <h3 class="resource-title">edX</h3>
+                <p class="resource-desc">哈佛大学和 MIT 创办的在线教育平台，提供免费大学课程</p>
+                <div class="resource-tags">
+                    <span class="tag">教育</span>
+                    <span class="tag">国际</span>
+                    <span class="tag">免费</span>
+                </div>
+                <a href="https://www.edx.org/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Khan Academy -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFE5E5;">📖</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Khan Academy</h3>
+                <p class="resource-desc">可汗学院，免费教育资源，K12 到大学课程全覆盖</p>
+                <div class="resource-tags">
+                    <span class="tag">教育</span>
+                    <span class="tag">免费</span>
+                    <span class="tag">K12</span>
+                </div>
+                <a href="https://www.khanacademy.org/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- B 站学习区 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5F4FF;">📺</div>
+            <div class="resource-content">
+                <h3 class="resource-title">B 站学习区</h3>
+                <p class="resource-desc">年轻人学习平台，海量免费教程视频，编程、设计、语言等</p>
+                <div class="resource-tags">
+                    <span class="tag">教育</span>
+                    <span class="tag">视频</span>
+                    <span class="tag">免费</span>
+                </div>
+                <a href="https://www.bilibili.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 得到 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFF4E5;">📱</div>
+            <div class="resource-content">
+                <h3 class="resource-title">得到</h3>
+                <p class="resource-desc">知识服务平台，各领域专家课程，碎片化学习神器</p>
+                <div class="resource-tags">
+                    <span class="tag">教育</span>
+                    <span class="tag">知识</span>
+                    <span class="tag">付费</span>
+                </div>
+                <a href="https://www.dedao.cn/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 知乎课堂 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5FFE5;">🎯</div>
+            <div class="resource-content">
+                <h3 class="resource-title">知乎课堂</h3>
+                <p class="resource-desc">专业知识分享平台，各行业专家 Live 讲座和专栏课程</p>
+                <div class="resource-tags">
+                    <span class="tag">教育</span>
+                    <span class="tag">问答</span>
+                    <span class="tag">专业</span>
+                </div>
+                <a href="https://www.zhihu.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Udemy -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #F0F0FF;">💼</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Udemy</h3>
+                <p class="resource-desc">全球实战技能平台，编程、设计、营销等实用课程，终身访问</p>
+                <div class="resource-tags">
+                    <span class="tag">教育</span>
+                    <span class="tag">技能</span>
+                    <span class="tag">实战</span>
+                </div>
+                <a href="https://www.udemy.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 学堂在线 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFE5F0;">🎓</div>
+            <div class="resource-content">
+                <h3 class="resource-title">学堂在线</h3>
+                <p class="resource-desc">清华大学发起的 MOOC 平台，国内外名校课程免费学习</p>
+                <div class="resource-tags">
+                    <span class="tag">教育</span>
+                    <span class="tag">清华</span>
+                    <span class="tag">MOOC</span>
+                </div>
+                <a href="https://www.xuetangx.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <h2>🎨 设计类资源（10 个）</h2>
+
+        <!-- Figma -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5F4FF;">🎨</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Figma</h3>
+                <p class="resource-desc">在线协作设计工具，UI/UX设计首选，支持实时协作和原型设计</p>
+                <div class="resource-tags">
+                    <span class="tag">设计</span>
+                    <span class="tag">UI</span>
+                    <span class="tag">协作</span>
+                </div>
+                <a href="https://www.figma.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Canva -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFF4E5;">🖼️</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Canva</h3>
+                <p class="resource-desc">在线设计平台，海量模板，零基础也能做出专业设计</p>
+                <div class="resource-tags">
+                    <span class="tag">设计</span>
+                    <span class="tag">模板</span>
+                    <span class="tag">简单</span>
+                </div>
+                <a href="https://www.canva.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Remove.bg -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5FFE5;">✂️</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Remove.bg</h3>
+                <p class="resource-desc">AI 自动抠图工具，5 秒去除背景，支持批量处理</p>
+                <div class="resource-tags">
+                    <span class="tag">设计</span>
+                    <span class="tag">AI</span>
+                    <span class="tag">抠图</span>
+                </div>
+                <a href="https://www.remove.bg/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- TinyPNG -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #F0F0FF;">🗜️</div>
+            <div class="resource-content">
+                <h3 class="resource-title">TinyPNG</h3>
+                <p class="resource-desc">智能图片压缩工具，压缩率高达 70%，画质几乎无损</p>
+                <div class="resource-tags">
+                    <span class="tag">设计</span>
+                    <span class="tag">压缩</span>
+                    <span class="tag">优化</span>
+                </div>
+                <a href="https://tinypng.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Unsplash -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFE5E5;">📷</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Unsplash</h3>
+                <p class="resource-desc">免费高质量图片库，百万张高清图片免费下载商用</p>
+                <div class="resource-tags">
+                    <span class="tag">设计</span>
+                    <span class="tag">图片</span>
+                    <span class="tag">免费</span>
+                </div>
+                <a href="https://unsplash.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Pexels -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5F4FF;">🎬</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Pexels</h3>
+                <p class="resource-desc">免费素材网站，提供高清图片、视频素材，可商用</p>
+                <div class="resource-tags">
+                    <span class="tag">设计</span>
+                    <span class="tag">图片</span>
+                    <span class="tag">视频</span>
+                </div>
+                <a href="https://www.pexels.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Dribbble -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFF4E5;">🏀</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Dribbble</h3>
+                <p class="resource-desc">设计师作品分享平台，全球顶尖设计师作品集，灵感来源</p>
+                <div class="resource-tags">
+                    <span class="tag">设计</span>
+                    <span class="tag">灵感</span>
+                    <span class="tag">作品</span>
+                </div>
+                <a href="https://dribbble.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Behance -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5FFE5;">🎨</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Behance</h3>
+                <p class="resource-desc">Adobe 旗下设计师作品平台，展示和发现创意作品</p>
+                <div class="resource-tags">
+                    <span class="tag">设计</span>
+                    <span class="tag">作品</span>
+                    <span class="tag">Adobe</span>
+                </div>
+                <a href="https://www.behance.net/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 站酷 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #F0F0FF;">🎯</div>
+            <div class="resource-content">
+                <h3 class="resource-title">站酷</h3>
+                <p class="resource-desc">国内领先的设计师互动平台，作品展示、招聘、学习</p>
+                <div class="resource-tags">
+                    <span class="tag">设计</span>
+                    <span class="tag">国内</span>
+                    <span class="tag">作品</span>
+                </div>
+                <a href="https://www.zcool.com.cn/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Adobe Express -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFE5F0;">✨</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Adobe Express</h3>
+                <p class="resource-desc">Adobe 快速设计工具，在线制作海报、社交媒体图片等</p>
+                <div class="resource-tags">
+                    <span class="tag">设计</span>
+                    <span class="tag">Adobe</span>
+                    <span class="tag">快速</span>
+                </div>
+                <a href="https://www.adobe.com/express/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <h2>💼 办公效率类资源（10 个）</h2>
+
+        <!-- Notion -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5F4FF;">📝</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Notion</h3>
+                <p class="resource-desc">全能笔记工具，支持文档、数据库、看板、Wiki 等多种功能</p>
+                <div class="resource-tags">
+                    <span class="tag">办公</span>
+                    <span class="tag">笔记</span>
+                    <span class="tag">协作</span>
+                </div>
+                <a href="https://www.notion.so/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Trello -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFF4E5;">📋</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Trello</h3>
+                <p class="resource-desc">看板项目管理工具，可视化任务管理，团队协作必备</p>
+                <div class="resource-tags">
+                    <span class="tag">办公</span>
+                    <span class="tag">项目</span>
+                    <span class="tag">管理</span>
+                </div>
+                <a href="https://trello.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Slack -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5FFE5;">💬</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Slack</h3>
+                <p class="resource-desc">团队沟通工具，频道式聊天，集成众多第三方应用</p>
+                <div class="resource-tags">
+                    <span class="tag">办公</span>
+                    <span class="tag">沟通</span>
+                    <span class="tag">团队</span>
+                </div>
+                <a href="https://slack.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Zoom -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #F0F0FF;">📹</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Zoom</h3>
+                <p class="resource-desc">视频会议工具，高清视频，支持大型会议和网络研讨会</p>
+                <div class="resource-tags">
+                    <span class="tag">办公</span>
+                    <span class="tag">会议</span>
+                    <span class="tag">视频</span>
+                </div>
+                <a href="https://zoom.us/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 腾讯会议 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFE5E5;">📹</div>
+            <div class="resource-content">
+                <h3 class="resource-title">腾讯会议</h3>
+                <p class="resource-desc">国内视频会议工具，稳定流畅，支持屏幕共享和录制</p>
+                <div class="resource-tags">
+                    <span class="tag">办公</span>
+                    <span class="tag">会议</span>
+                    <span class="tag">国内</span>
+                </div>
+                <a href="https://meeting.tencent.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 飞书 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5F4FF;">📱</div>
+            <div class="resource-content">
+                <h3 class="resource-title">飞书</h3>
+                <p class="resource-desc">企业协作平台，整合 IM、日历、文档、视频会议等功能</p>
+                <div class="resource-tags">
+                    <span class="tag">办公</span>
+                    <span class="tag">协作</span>
+                    <span class="tag">企业</span>
+                </div>
+                <a href="https://www.feishu.cn/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 钉钉 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFF4E5;">💼</div>
+            <div class="resource-content">
+                <h3 class="resource-title">钉钉</h3>
+                <p class="resource-desc">阿里巴巴企业办公平台，打卡、审批、会议、文档一体化</p>
+                <div class="resource-tags">
+                    <span class="tag">办公</span>
+                    <span class="tag">企业</span>
+                    <span class="tag">阿里</span>
+                </div>
+                <a href="https://www.dingtalk.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- ProcessOn -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5FFE5;">🔄</div>
+            <div class="resource-content">
+                <h3 class="resource-title">ProcessOn</h3>
+                <p class="resource-desc">在线流程图工具，支持思维导图、UML、原型图等</p>
+                <div class="resource-tags">
+                    <span class="tag">办公</span>
+                    <span class="tag">流程图</span>
+                    <span class="tag">在线</span>
+                </div>
+                <a href="https://www.processon.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 石墨文档 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #F0F0FF;">📄</div>
+            <div class="resource-content">
+                <h3 class="resource-title">石墨文档</h3>
+                <p class="resource-desc">在线协作文档，支持多人实时编辑，云端自动保存</p>
+                <div class="resource-tags">
+                    <span class="tag">办公</span>
+                    <span class="tag">文档</span>
+                    <span class="tag">协作</span>
+                </div>
+                <a href="https://shimo.im/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 印象笔记 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFE5F0;">🐘</div>
+            <div class="resource-content">
+                <h3 class="resource-title">印象笔记</h3>
+                <p class="resource-desc">知识管理工具，支持多端同步，剪藏功能强大</p>
+                <div class="resource-tags">
+                    <span class="tag">办公</span>
+                    <span class="tag">笔记</span>
+                    <span class="tag">知识</span>
+                </div>
+                <a href="https://www.yinxiang.com/" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <div class="stats">
+            <h2>✅ 添加完成</h2>
+            <p><strong>教育类：</strong>10 个 ✅</p>
+            <p><strong>设计类：</strong>10 个 ✅</p>
+            <p><strong>办公效率：</strong>10 个 ✅</p>
+            <p><strong>总计：</strong>30 个新资源已准备就绪</p>
+            <p><strong>下一步：</strong>复制到 index.html 对应分类下</p>
+        </div>
+    </div>
+</body>
+</html>

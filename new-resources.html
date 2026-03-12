@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 导航站 - 新增资源</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .resource-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 15px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            display: flex;
+            gap: 20px;
+        }
+        .resource-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            flex-shrink: 0;
+        }
+        .resource-content { flex: 1; }
+        .resource-title { font-size: 18px; font-weight: bold; margin-bottom: 8px; color: #333; }
+        .resource-desc { font-size: 14px; color: #666; margin-bottom: 15px; line-height: 1.6; }
+        .resource-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 15px; }
+        .tag { padding: 4px 12px; background: #f0f0f0; border-radius: 12px; font-size: 12px; color: #666; }
+        .resource-link {
+            display: inline-block;
+            padding: 8px 20px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        .resource-link:hover { background: #764ba2; }
+        h2 { color: #667eea; margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 新增资源预览</h1>
+        <p>以下是准备添加到网站的新资源，共 20 个</p>
+
+        <h2>🤖 AI 工具（新增 10 个）</h2>
+
+        <!-- Claude -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5F4FF;">🤖</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Claude</h3>
+                <p class="resource-desc">Anthropic 最强 AI 助手，对话自然，逻辑清晰，支持长文本处理</p>
+                <div class="resource-tags">
+                    <span class="tag">对话</span>
+                    <span class="tag">写作</span>
+                    <span class="tag">编程</span>
+                </div>
+                <a href="https://claude.ai" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Gemini -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFF4E5;">✨</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Gemini</h3>
+                <p class="resource-desc">Google 最强 AI 模型，支持文本、图片、代码多模态处理</p>
+                <div class="resource-tags">
+                    <span class="tag">对话</span>
+                    <span class="tag">多模态</span>
+                    <span class="tag">Google</span>
+                </div>
+                <a href="https://gemini.google.com" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Suno -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFE5F0;">🎵</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Suno</h3>
+                <p class="resource-desc">AI 音乐生成神器，输入文字即可创作完整歌曲，支持多种风格</p>
+                <div class="resource-tags">
+                    <span class="tag">音乐</span>
+                    <span class="tag">生成</span>
+                    <span class="tag">创意</span>
+                </div>
+                <a href="https://suno.ai" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Canva AI -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5FFE5;">🎨</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Canva AI</h3>
+                <p class="resource-desc">在线设计工具，AI 功能强大，一键生成海报、社交媒体图片</p>
+                <div class="resource-tags">
+                    <span class="tag">设计</span>
+                    <span class="tag">图片</span>
+                    <span class="tag">模板</span>
+                </div>
+                <a href="https://www.canva.com" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Jasper -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #F0F0FF;">✍️</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Jasper</h3>
+                <p class="resource-desc">专业 AI 写作工具，营销文案、博客文章、广告语一键生成</p>
+                <div class="resource-tags">
+                    <span class="tag">写作</span>
+                    <span class="tag">营销</span>
+                    <span class="tag">商业</span>
+                </div>
+                <a href="https://www.jasper.ai" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Descript -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFE5E5;">🎬</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Descript</h3>
+                <p class="resource-desc">AI 视频编辑工具，像编辑文档一样编辑视频，支持语音克隆</p>
+                <div class="resource-tags">
+                    <span class="tag">视频</span>
+                    <span class="tag">编辑</span>
+                    <span class="tag">AI</span>
+                </div>
+                <a href="https://www.descript.com" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- ElevenLabs -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5F4FF;">🎤</div>
+            <div class="resource-content">
+                <h3 class="resource-title">ElevenLabs</h3>
+                <p class="resource-desc">AI 语音生成平台，文本转语音，支持多语言和情感表达</p>
+                <div class="resource-tags">
+                    <span class="tag">语音</span>
+                    <span class="tag">TTS</span>
+                    <span class="tag">多语言</span>
+                </div>
+                <a href="https://elevenlabs.io" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Stable Diffusion -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFF4E5;">🖼️</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Stable Diffusion</h3>
+                <p class="resource-desc">开源 AI 绘画模型，本地部署，免费使用，社区活跃</p>
+                <div class="resource-tags">
+                    <span class="tag">绘画</span>
+                    <span class="tag">开源</span>
+                    <span class="tag">免费</span>
+                </div>
+                <a href="https://stability.ai" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Grammarly -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5FFE5;">✅</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Grammarly</h3>
+                <p class="resource-desc">AI 写作助手，语法检查、拼写纠正、风格优化</p>
+                <div class="resource-tags">
+                    <span class="tag">写作</span>
+                    <span class="tag">校对</span>
+                    <span class="tag">英语</span>
+                </div>
+                <a href="https://www.grammarly.com" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Zapier -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #F0F0FF;">⚡</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Zapier</h3>
+                <p class="resource-desc">自动化工具，连接 5000+ 应用，实现工作流自动化</p>
+                <div class="resource-tags">
+                    <span class="tag">自动化</span>
+                    <span class="tag">工作流</span>
+                    <span class="tag">集成</span>
+                </div>
+                <a href="https://zapier.com" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <h2>☁️ 网盘搜索（新增 5 个）</h2>
+
+        <!-- 夸克网盘 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5F4FF;">☁️</div>
+            <div class="resource-content">
+                <h3 class="resource-title">夸克网盘</h3>
+                <p class="resource-desc">阿里旗下网盘，空间大，速度快，支持在线播放</p>
+                <div class="resource-tags">
+                    <span class="tag">网盘</span>
+                    <span class="tag">阿里</span>
+                    <span class="tag">高速</span>
+                </div>
+                <a href="https://pan.quark.cn" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 天翼云盘 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFF4E5;">☁️</div>
+            <div class="resource-content">
+                <h3 class="resource-title">天翼云盘</h3>
+                <p class="resource-desc">中国电信出品，稳定可靠，家庭共享功能强大</p>
+                <div class="resource-tags">
+                    <span class="tag">网盘</span>
+                    <span class="tag">电信</span>
+                    <span class="tag">家庭</span>
+                </div>
+                <a href="https://cloud.189.cn" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- 奈斯搜索 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5FFE5;">🔍</div>
+            <div class="resource-content">
+                <h3 class="resource-title">奈斯搜索</h3>
+                <p class="resource-desc">综合资源搜索平台，网盘、文档、教程一网打尽</p>
+                <div class="resource-tags">
+                    <span class="tag">搜索</span>
+                    <span class="tag">综合</span>
+                    <span class="tag">资源</span>
+                </div>
+                <a href="https://www.niceso.fun" target="_blank" class="resource-link">访问搜索 →</a>
+            </div>
+        </div>
+
+        <!-- 云盘精灵 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #F0F0FF;">🔍</div>
+            <div class="resource-content">
+                <h3 class="resource-title">云盘精灵</h3>
+                <p class="resource-desc">百度网盘搜索引擎，资源丰富，更新及时</p>
+                <div class="resource-tags">
+                    <span class="tag">搜索</span>
+                    <span class="tag">百度</span>
+                    <span class="tag">网盘</span>
+                </div>
+                <a href="https://www.yunpanjingling.com" target="_blank" class="resource-link">访问搜索 →</a>
+            </div>
+        </div>
+
+        <!-- 盘搜 -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFE5F0;">🔍</div>
+            <div class="resource-content">
+                <h3 class="resource-title">盘搜</h3>
+                <p class="resource-desc">老牌网盘搜索引擎，支持多种网盘格式</p>
+                <div class="resource-tags">
+                    <span class="tag">搜索</span>
+                    <span class="tag">多平台</span>
+                    <span class="tag">老牌</span>
+                </div>
+                <a href="https://www.pansou.com" target="_blank" class="resource-link">访问搜索 →</a>
+            </div>
+        </div>
+
+        <h2>🌐 跨境电商（新增 5 个）</h2>
+
+        <!-- eBay -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5F4FF;">🛒</div>
+            <div class="resource-content">
+                <h3 class="resource-title">eBay</h3>
+                <p class="resource-desc">老牌跨境电商平台，适合二手和特色商品，拍卖模式独特</p>
+                <div class="resource-tags">
+                    <span class="tag">平台</span>
+                    <span class="tag">拍卖</span>
+                    <span class="tag">二手</span>
+                </div>
+                <a href="https://www.ebay.com" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- AliExpress -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFF4E5;">🛒</div>
+            <div class="resource-content">
+                <h3 class="resource-title">AliExpress</h3>
+                <p class="resource-desc">阿里巴巴旗下跨境电商平台，适合小额批发，一件代发</p>
+                <div class="resource-tags">
+                    <span class="tag">平台</span>
+                    <span class="tag">批发</span>
+                    <span class="tag">一件代发</span>
+                </div>
+                <a href="https://www.aliexpress.com" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- WooCommerce -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #E5FFE5;">🛒</div>
+            <div class="resource-content">
+                <h3 class="resource-title">WooCommerce</h3>
+                <p class="resource-desc">WordPress 电商插件，自由度高，适合定制，开源免费</p>
+                <div class="resource-tags">
+                    <span class="tag">建站</span>
+                    <span class="tag">开源</span>
+                    <span class="tag">WordPress</span>
+                </div>
+                <a href="https://woocommerce.com" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Etsy -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #F0F0FF;">🛒</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Etsy</h3>
+                <p class="resource-desc">手工艺品电商平台，适合原创设计、手工制品</p>
+                <div class="resource-tags">
+                    <span class="tag">平台</span>
+                    <span class="tag">手工</span>
+                    <span class="tag">原创</span>
+                </div>
+                <a href="https://www.etsy.com" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <!-- Shopee -->
+        <div class="resource-card">
+            <div class="resource-icon" style="background: #FFE5E5;">🛒</div>
+            <div class="resource-content">
+                <h3 class="resource-title">Shopee</h3>
+                <p class="resource-desc">东南亚领先电商平台，市场增长快，入驻门槛低</p>
+                <div class="resource-tags">
+                    <span class="tag">平台</span>
+                    <span class="tag">东南亚</span>
+                    <span class="tag">增长</span>
+                </div>
+                <a href="https://shopee.com" target="_blank" class="resource-link">访问官网 →</a>
+            </div>
+        </div>
+
+        <p style="margin-top: 40px; padding: 20px; background: #f0f0f0; border-radius: 10px;">
+            <strong>📊 统计：</strong>本次新增 20 个优质资源<br>
+            <strong>🎯 总计：</strong>网站现收录 33 个资源（原 13 个 + 新增 20 个）
+        </p>
+    </div>
+</body>
+</html>
